@@ -182,7 +182,7 @@
       z-index: 1;
       background: linear-gradient(90deg, var(--forest) 0, transparent 26%), linear-gradient(0deg, rgba(1,7,12,.58), transparent 48%);
     }
-    .hero-media > img:not(.brand-mark) { width: 100%; height: 100%; object-fit: cover; object-position: 55% center; filter: saturate(.9) contrast(1.04) brightness(1.12); }
+    .hero-media > img:not(.brand-mark) { width: 100%; height: 100%; object-fit: contain; object-position: 55% center; filter: saturate(.9) contrast(1.04) brightness(1.12); }
     .brand-mark {
       position: absolute;
       z-index: 2;
@@ -190,7 +190,7 @@
       right: 26px;
       width: 150px;
       height: 150px;
-      object-fit: cover;
+      object-fit: contain;
       border: 2px solid rgba(56, 167, 255, .75);
       box-shadow: 0 14px 32px rgba(0, 0, 0, .38);
     }
@@ -492,8 +492,8 @@
           <div class="hero-note">Truck-bed loads · Local service · Photo-based quotes</div>
         </div>
         <div class="hero-media">
-          <img src="assets/hero-truck.jpg" alt="Black Ram pickup used by Cascade Hauling and Removal" />
-          <img class="brand-mark" src="assets/cascade-brand.jpg" alt="Cascade Hauling and Removal mountain and truck emblem" />
+          <img src="assets/dodge-night.jpg" alt="Black Ram pickup used by Cascade Hauling and Removal" />
+          <img class="brand-mark" src="assets/cascade-logo.webp" alt="Cascade Hauling and Removal mountain and truck emblem" />
           <div class="truck-caption">Your local hauling truck</div>
         </div>
       </div>
