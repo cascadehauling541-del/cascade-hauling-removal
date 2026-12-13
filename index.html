@@ -733,6 +733,7 @@
             <div class="result-actions">
               <a class="button primary" id="sendText" href="sms:+15412322066" target="_blank" rel="noopener">Open in Messages</a>
               <button class="button copy-button" type="button" id="copyText">Copy details</button>
+              <a class="button primary" id="sendEmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=cascadehauling541@gmail.com&amp;su=Free%20Quote%20Request" target="_blank" rel="noopener">Send in Email</a>
             </div>
           </div>
         </form>
@@ -785,12 +786,36 @@
         ].join('\n');
       }
 
-      form.addEventListener('submit', function (event) {
+      function buildEmailBody() {
+          var data = new FormData(form);
+          return [
+            'Hi Cascade Hauling & Removal, I would like a quote.',
+            '',
+            'Name: ' + (data.get('name') || ''),
+            'Pickup area: ' + (data.get('area') || ''),
+            'Service: ' + (data.get('service') || ''),
+            'Estimated load: ' + (data.get('load') || ''),
+            'Preferred timing: ' + (data.get('timing') || ''),
+            'What needs to go: ' + (data.get('details') || ''),
+            '',
+            'I can attach photos to this email.'
+          ].join('\n');
+        }
+
+        function updateEmailLink() {
+          document.getElementById('sendEmail').href = 'https://mail.google.com/mail/?view=cm&fs=1&to=cascadehauling541@gmail.com&su=' + encodeURIComponent('Free Quote Request') + '&body=' + encodeURIComponent(buildEmailBody());
+        }
+
+        updateEmailLink();
+        document.getElementById('sendEmail').addEventListener('click', updateEmailLink);
+
+        form.addEventListener('submit', function (event) {
         event.preventDefault();
         if (!form.reportValidity()) return;
         quoteText = buildQuoteText();
         sendText.href = 'sms:+15412322066?body=' + encodeURIComponent(quoteText);
-        result.classList.add('show');
+        updateEmailLink();
+          result.classList.add('show');
         result.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
       });
 
