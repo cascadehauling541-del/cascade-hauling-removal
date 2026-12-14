@@ -13,11 +13,11 @@ gtag('config',	'G-7G39BT7QGZ');
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#030608" />
-  <meta name="description" content="Local junk removal, dump runs, moving help, and material delivery in Sweet Home, Albany, Lebanon, Brownsville & Corvallis, Oregon and surrounding areas." />
+  <meta name="description" content="Local junk removal, garage, estate, storage unit, foreclosure/eviction, office, and attic/basement cleanouts, dump runs, moving help, and material delivery in Sweet Home, Albany, Lebanon, Brownsville & Corvallis, Oregon and surrounding areas." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://cascadehauling541-del.github.io/cascade-hauling-removal" />
   <meta property="og:title" content="Cascade Hauling &amp; Removal" />
-  <meta property="og:description" content="Local junk removal, dump runs, moving help, and material delivery in Sweet Home, Albany, Lebanon, Brownsville & Corvallis, Oregon and surrounding areas." />
+  <meta property="og:description" content="Local junk removal, garage, estate, storage unit, foreclosure/eviction, office, and attic/basement cleanouts, dump runs, moving help, and material delivery in Sweet Home, Albany, Lebanon, Brownsville & Corvallis, Oregon and surrounding areas." />
   <meta property="og:image" content="https://cascadehauling541-del.github.io/cascade-hauling-removal/assets/cascade-logo.png?v=2" />
   <meta property="og:image:secure_url" content="https://cascadehauling541-del.github.io/cascade-hauling-removal/assets/cascade-logo.png?v=2" />
   <meta property="og:image:type" content="image/png" />
@@ -26,7 +26,7 @@ gtag('config',	'G-7G39BT7QGZ');
   <meta property="og:image:alt" content="Cascade Hauling &amp; Removal logo" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Cascade Hauling &amp; Removal" />
-  <meta name="twitter:description" content="Local junk removal, dump runs, moving help, and material delivery in Sweet Home, Albany, Lebanon, Brownsville & Corvallis, Oregon and surrounding areas." />
+  <meta name="twitter:description" content="Local junk removal, garage, estate, storage unit, foreclosure/eviction, office, and attic/basement cleanouts, dump runs, moving help, and material delivery in Sweet Home, Albany, Lebanon, Brownsville & Corvallis, Oregon and surrounding areas." />
   <meta name="twitter:image" content="https://cascadehauling541-del.github.io/cascade-hauling-removal/assets/cascade-logo.png?v=2" />
   <meta name="twitter:image:alt" content="Cascade Hauling &amp; Removal logo" />
   <link rel="image_src" href="https://cascadehauling541-del.github.io/cascade-hauling-removal/assets/cascade-logo.png?v=2" />
@@ -229,8 +229,8 @@ gtag('config',	'G-7G39BT7QGZ');
       padding: 30px 28px 34px;
       border-right: 1px solid var(--line);
     }
-    .service:first-child { padding-left: 0; }
-    .service:last-child { border-right: 0; padding-right: 0; }
+    .service:first-child, .service:nth-child(4n+1) { padding-left: 0; }
+    .service:last-child, .service:nth-child(4n) { border-right: 0; padding-right: 0; }
     .service svg { width: 35px; height: 35px; color: var(--orange); margin-bottom: 21px; }
     .service h3 { font-size: 1.75rem; margin-bottom: 12px; }
     .service p { margin: 0; color: var(--muted); font-size: .98rem; }
@@ -399,9 +399,9 @@ gtag('config',	'G-7G39BT7QGZ');
       .hero-media::before { background: linear-gradient(180deg, var(--forest), transparent 28%), linear-gradient(0deg, rgba(1,7,12,.55), transparent 55%); }
       .services-grid { grid-template-columns: 1fr 1fr; }
       .service { border-bottom: 1px solid var(--line); }
-      .service:nth-child(2) { border-right: 0; padding-right: 0; }
-      .service:nth-child(3) { padding-left: 0; border-bottom: 0; }
-      .service:nth-child(4) { border-bottom: 0; }
+      .service:nth-child(2), .service:nth-child(even) { border-right: 0; padding-right: 0; } .service:nth-child(odd) { padding-left: 0; }
+      .service:nth-child(3) { padding-left: 0; }
+      .service:nth-last-child(-n+2) { border-bottom: 0; }
       .pricing-layout, .quote-layout, .pickup-layout, .work-layout, .reviews-layout { grid-template-columns: 1fr; gap: 42px; }
       .quote-copy, .reviews-copy { position: static; }
     }
@@ -422,7 +422,7 @@ gtag('config',	'G-7G39BT7QGZ');
       section { padding: 66px 0; }
       .section-head { margin-bottom: 30px; }
       .services-grid, .steps { grid-template-columns: 1fr; }
-      .service, .service:first-child, .service:nth-child(2), .service:nth-child(3), .service:nth-child(4), .service:last-child {
+      .service, .service:first-child, .service:nth-child(n), .service:last-child {
         padding: 25px 0; border-right: 0; border-bottom: 1px solid var(--line);
       }
       .service:last-child { border-bottom: 0; }
@@ -493,12 +493,12 @@ gtag('config',	'G-7G39BT7QGZ');
         <div class="hero-copy">
           <p class="eyebrow">Cascade Hauling &amp; Removal · Sweet Home, Albany, Lebanon, Brownsville &amp; Corvallis, Oregon</p>
           <h1>Get rid of the junk. Make room for what matters.</h1>
-          <p>Fast, straightforward junk removal and dump runs for Sweet Home, Albany, Lebanon, Brownsville, Corvallis and nearby communities. Send photos, get a clear quote, and choose a pickup time that works.</p>
+          <p>Fast, straightforward junk removal and dump runs for Sweet Home, Albany, Lebanon, Brownsville, Corvallis and nearby communities. Send photos, get a clear quote, and choose a pickup time that works — same-day/next-day pickup often available.</p>
           <div class="cta-row">
             <a class="button primary" href="#quote">Get a free quote</a>
             <a class="button secondary" href="sms:+15412322066" target="_blank" rel="noopener">Text photos</a>
           </div>
-          <div class="hero-note">Truck-bed loads · Local service · Photo-based quotes</div>
+          <div class="hero-note">Truck-bed loads · Locally owned · Photo-based free quote · Upfront price, no hidden fees · We do all the lifting</div>
         </div>
         <div class="hero-media">
           <img src="assets/dodge-night.jpg" alt="Black Ram pickup used by Cascade Hauling and Removal" />
@@ -534,7 +534,7 @@ gtag('config',	'G-7G39BT7QGZ');
           <article class="service">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 18h16M6 18l2-8h8l2 8M9 10V6h6v4M3 21h18" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
             <h3>Material delivery</h3>
-            <p>Delivery of firewood, rock, and mulch around Sweet Home, Albany, Lebanon, Brownsville, Corvallis and nearby communities.</p>
+            <p>Delivery of firewood, rock, and mulch around Sweet Home, Albany, Lebanon, Brownsville, Corvallis and nearby communities.</p></article><article class="service"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-7h6v7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Garage cleanout</h3><p>Clear out stored clutter, old furniture, boxes, and unwanted items from your garage.</p></article><article class="service"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13M2 21h20M10 21v-6h4v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Estate cleanout</h3><p>Respectful help clearing household items and furniture from an estate property.</p></article><article class="service"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4V8zM4 8l8 4 8-4M12 12v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Storage unit cleanout</h3><p>Empty a storage unit and haul away the items you no longer need.</p></article><article class="service"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 3h7v18h-7M3 21h18M14 12h-3M5 7h6M5 12h4M5 17h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Foreclosure/eviction cleanout</h3><p>Removal of leftover furniture, trash, and household items from vacant properties.</p></article><article class="service"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 21V4h14v17M3 21h18M9 8h2M13 8h2M9 12h2M13 12h2M10 21v-4h4v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Office cleanout</h3><p>Clear desks, chairs, boxes, and office clutter when you move or downsize.</p></article><article class="service"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 10l9-6 9 6M5 9v11h14V9M9 20v-6h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Attic/basement cleanout</h3><p>Haul away stored boxes, furniture, and clutter from attics and basements.</p>
           </article>
         </div>
       </div>
@@ -554,7 +554,7 @@ gtag('config',	'G-7G39BT7QGZ');
           <div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Garage and household clutter</div>
           <div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Old mowers, metal, and scrap</div>
           <div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Tires</div>
-          <div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Yard debris, branches, brush, and leaves</div>
+          <div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Yard debris, branches, brush, and leaves</div><div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Furniture removal</div><div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Appliance removal</div><div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Mattress removal</div><div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hot tub removal</div><div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Scrap metal</div><div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Construction debris</div><div class="pickup-item" role="listitem"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Yard debris / yard waste</div>
         </div>
       </div>
     </section>
@@ -681,7 +681,7 @@ gtag('config',	'G-7G39BT7QGZ');
       <div class="wrap quote-layout">
         <div class="quote-copy">
           <h2 id="quote-title">Ready to clear it out?</h2>
-          <p>Build a ready-to-send quote request in under a minute. Add your photos in Messages, then send it directly.</p></a>
+          <p>Get a free estimate — build a ready-to-send quote request in under a minute. Add your photos in Messages, then send it directly.</p></a>
           <div class="direct-contact">
             <a href="tel:+15412322066" target="_blank" rel="noopener">Call (541) 232-2066</a>
             <a href="sms:+15412322066" target="_blank" rel="noopener">Or start a blank text</a>
