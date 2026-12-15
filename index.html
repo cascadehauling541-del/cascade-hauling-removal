@@ -1012,7 +1012,7 @@ document.querySelectorAll("#booking [data-step]").forEach(function(s){s.classLis
 document.querySelectorAll("#booking .progress div").forEach(function(p,idx){p.classList.toggle("on",idx<step)});
 $("bk-stepLabel").textContent=labels[step];if(step===4)refreshSend();document.getElementById("booking").scrollIntoView({behavior:"smooth"})}
 document.querySelectorAll("#booking [data-next]").forEach(function(btn){btn.addEventListener("click",function(){go(Number(btn.getAttribute("data-next")))})});
-["bk-estimate","bk-name","bk-phone","bk-town","bk-job"].forEach(function(id){$(id).addEventListener("input",refreshSend);$(id).addEventListener("change",refreshSend)});
+["bk-estimate","bk-name","bk-phone","bk-town","bk-service","bk-job"].forEach(function(id){$(id).addEventListener("input",refreshSend);$(id).addEventListener("change",refreshSend)});
 $("bk-copyBtn").addEventListener("click",function(){var msg=message();
 function done(){$("bk-copyStatus").textContent="Copied. Now paste it into a text or email to William."}
 function fallback(){var ta=document.createElement("textarea");ta.value=msg;ta.style.position="fixed";ta.style.opacity="0";
