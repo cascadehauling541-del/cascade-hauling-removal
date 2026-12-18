@@ -1,0 +1,84 @@
+{
+  "background_color": "#000000",
+  "categories": [
+    "business",
+    "utilities"
+  ],
+  "description": "Junk removal, cleanouts, landscaping and material delivery in Sweet Home, Albany, Lebanon, Brownsville & Corvallis, Oregon. Call or text (541) 232-2066.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "192x192",
+      "src": "icons/icon-maskable-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/icon-maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "lang": "en",
+  "name": "Cascade Hauling & Removal",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Cascade Hauling",
+  "shortcuts": [
+    {
+      "description": "Book junk removal, a cleanout or landscaping",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icons/icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Book a haul",
+      "short_name": "Book",
+      "url": "./#booking"
+    },
+    {
+      "description": "See Cascade Hauling prices",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icons/icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Prices",
+      "short_name": "Prices",
+      "url": "./#pricing"
+    },
+    {
+      "description": "Call, text, book and social links",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icons/icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Call or text links",
+      "short_name": "Hub",
+      "url": "./hub.html"
+    }
+  ],
+  "start_url": "./?source=pwa",
+  "theme_color": "#000000"
+}

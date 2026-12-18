@@ -85,6 +85,14 @@
   footer { text-align: center; padding-top: 14px; color: #374151; font-size: 16px; line-height: 1.6; }
   footer a { color: #0b5cad; font-weight: 700; text-decoration: none; }
 </style>
+  <!-- Cascade installable app (PWA) -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-title" content="Cascade Hauling" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
 </head>
 <body>
 <div class="wrap">
@@ -169,5 +177,6 @@
   </footer>
 
 </div>
+  <script src="pwa-install.js" defer></script>
 </body>
 </html>
