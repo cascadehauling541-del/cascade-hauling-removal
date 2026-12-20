@@ -79,6 +79,6 @@
       "url": "./hub.html"
     }
   ],
-  "start_url": "./?source=pwa",
+  "start_url": "./hub.html?source=pwa",
   "theme_color": "#000000"
 }
