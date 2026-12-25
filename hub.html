@@ -21,7 +21,7 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: #f4f6f9;
+    background: #f5f5f4;
     color: #111;
     -webkit-text-size-adjust: 100%;
   }
@@ -32,20 +32,20 @@
     text-align: center;
     padding: 28px 16px 24px;
     margin: 0 -16px 20px;
-    border-bottom: 5px solid #1e90ff;
+    border-bottom: 5px solid #14532d;
   }
   header img.logo {
-    width: 100%; max-width: 460px; height: auto;
+    width: 220px; max-width: 80%; height: auto;
     border-radius: 12px; margin-bottom: 14px;
   }
   header h1 {
     font-size: 30px; line-height: 1.15; letter-spacing: .5px;
     text-transform: uppercase;
   }
-  header h1 .blue { color: #38a8ff; text-shadow: 0 0 14px rgba(56,168,255,.8); }
-  header .tag { font-size: 19px; margin-top: 8px; color: #e8eef5; }
-  header .towns { font-size: 16px; margin-top: 10px; color: #b9c9da; line-height: 1.4; }
-  header .hours { font-size: 16px; margin-top: 4px; color: #b9c9da; }
+  header h1 .blue { color: #4ade80; }
+  header .tag { font-size: 19px; margin-top: 8px; color: #e7e5e4; }
+  header .towns { font-size: 16px; margin-top: 10px; color: #d6d3d1; line-height: 1.4; }
+  header .hours { font-size: 16px; margin-top: 4px; color: #d6d3d1; }
   a.btn {
     display: flex; align-items: center; gap: 14px;
     text-decoration: none;
@@ -61,29 +61,38 @@
   a.btn .words { flex: 1; }
   a.btn .main { display: block; font-size: 24px; font-weight: 800; line-height: 1.2; }
   a.btn .sub { display: block; font-size: 16px; margin-top: 3px; line-height: 1.35; }
-  .btn-call { background: #1e90ff; color: #fff; }
-  .btn-call .sub { color: #e3f1ff; }
-  .btn-text { background: #000; color: #fff; border: 2px solid #1e90ff; }
-  .btn-text .sub { color: #c9d8e8; }
-  .btn-book { background: #1e90ff; color: #fff; }
-  .btn-book .sub { color: #e3f1ff; }
-  .btn-plain { background: #fff; color: #111; border: 2px solid #d5dde6; }
+   .btn-call { background: #14532d; color: #fff; }
+  .btn-call .sub { color: #dcfce7; }
+  .btn-text { background: #000; color: #fff; border: 2px solid #14532d; }
+  .btn-text .sub { color: #d6d3d1; }
+  .btn-book { background: #14532d; color: #fff; }
+  .btn-book .sub { color: #dcfce7; }
+  .btn-plain { background: #fff; color: #111; border: 2px solid #d6d3d1; }
   .btn-plain .sub { color: #4b5563; }
-  .btn-plain .main { color: #0b5cad; }
+  .btn-plain .main { color: #14532d; }
   .stars { color: #f5a623; letter-spacing: 2px; }
   .card {
-    background: #fff; border: 2px solid #d5dde6; border-radius: 16px;
+    background: #fff; border: 2px solid #d6d3d1; border-radius: 16px;
     padding: 20px; margin: 22px 0 14px;
   }
   .card h2 { font-size: 22px; margin-bottom: 12px; color: #000; }
   .card p, .card li { font-size: 17px; line-height: 1.5; }
   .card ul { list-style: none; }
-  .card li { padding: 5px 0; border-bottom: 1px solid #eef1f5; display: flex; justify-content: space-between; gap: 12px; }
+  .card li { padding: 5px 0; border-bottom: 1px solid #e7e5e4; display: flex; justify-content: space-between; gap: 12px; }
   .card li:last-child { border-bottom: none; }
   .card .price { font-weight: 800; white-space: nowrap; }
   .card .note { margin-top: 12px; color: #374151; }
   footer { text-align: center; padding-top: 14px; color: #374151; font-size: 16px; line-height: 1.6; }
-  footer a { color: #0b5cad; font-weight: 700; text-decoration: none; }
+  footer a { color: #14532d; font-weight: 700; text-decoration: none; }
+
+  .btn-prices { background:#fff; color:#111; border:3px solid #14532d; }
+  .btn-prices .main{color:#14532d}.btn-prices .sub{color:#44403c}
+  .secondary{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+  .secondary a{display:flex;align-items:center;gap:8px;min-height:56px;padding:12px;border:2px solid #d6d3d1;border-radius:14px;background:#fff;color:#111;text-decoration:none;font-weight:700;font-size:16px}
+  .secondary .icon{font-size:22px}
+  header img.truck{width:100%;max-width:520px;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;margin:16px 0 4px;border:3px solid #14532d}
+  .section-label{font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#14532d;margin:22px 0 10px}
+  @media(max-width:420px){header h1{font-size:27px}a.btn{padding:18px 16px;min-height:76px}a.btn .main{font-size:22px}.secondary{grid-template-columns:1fr 1fr}}
 </style>
   <!-- Cascade installable app (PWA) -->
   <link rel="manifest" href="manifest.webmanifest" />
@@ -94,13 +103,14 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
 </head>
-<body><!-- Christmas banner: remove Dec 26 --><div style="background:#14532d;color:#fff;text-align:center;padding:12px 16px;font-weight:800;font-size:17px;line-height:1.4;position:relative;z-index:50">🎄 15% OFF CLEANOUTS BOOKED BEFORE CHRISTMAS 🎄 <a href="tel:+15412322066" style="color:#fff;text-decoration:underline;white-space:nowrap">Call/text (541) 232-2066</a></div>
+<body>
 <div class="wrap">
 
   <header>
-    <img class="logo" src="opening-screen.jpg" alt="Cascade Hauling and Removal — junk removal, cleanouts, landscaping. Call or text (541) 232-2066">
+    <img class="logo" src="https://cascadehauling541-del.github.io/cascade-hauling-removal/assets/cascade-logo.png" alt="Cascade Hauling &amp; Removal logo" onerror="this.style.display='none'">
     <h1><span class="blue">Cascade</span> Hauling<br>&amp; Removal</h1>
     <p class="tag">Stop staring at that junk. I'll make it disappear.</p>
+    <img class="truck" src="assets/donate-truck-side.jpg" alt="William's actual black Dodge Ram loaded for a Cascade Hauling job" fetchpriority="high">
     <p class="towns">📍 Sweet Home · Albany · Lebanon<br>Brownsville · Corvallis &amp; Linn County</p>
     <p class="hours">Open every day 8 AM – 9 PM</p>
   </header>
@@ -121,7 +131,7 @@
     </span>
   </a>
 
-  <a class="btn btn-book" href="./#booking">
+  <a class="btn btn-book" href="./index.html#booking">
     <span class="icon">📅</span>
     <span class="words">
       <span class="main">Book a haul</span>
@@ -129,7 +139,7 @@
     </span>
   </a>
 
-  <a class="btn btn-plain" href="./#calculator">
+  <a class="btn btn-prices" href="./index.html#calculator">
     <span class="icon">🧮</span>
     <span class="words">
       <span class="main">Prices &amp; quote calculator</span>
@@ -137,23 +147,17 @@
     </span>
   </a>
 
-  <a class="btn btn-plain" href="https://share.google/BWeDdHPZGPZmETLsD" target="_blank" rel="noopener">
-    <span class="icon">⭐</span>
-    <span class="words">
-      <span class="main">Google reviews</span>
-      <span class="sub"><span class="stars">★★★★★</span> 5.0 — see what neighbors say</span>
-    </span>
-  </a>
+  <p class="section-label">Reviews &amp; follow along</p>
+  <div class="secondary">
+    <a href="https://share.google/BWeDdHPZGPZmETLsD" target="_blank" rel="noopener"><span class="icon">⭐</span><span>Google Reviews<br><span class="stars">★★★★★</span> 5.0 (2 reviews)</span></a>
+    <a href="./index.html"><span class="icon">🌐</span><span>Full Website</span></a>
+    <a href="https://www.facebook.com/profile.php?id=61594362854544" target="_blank" rel="noopener"><span class="icon">f</span><span>Facebook</span></a>
+    <a href="https://www.instagram.com/cascadehauling541/" target="_blank" rel="noopener"><span class="icon">◎</span><span>Instagram<br>@cascadehauling541</span></a>
+    <a href="https://www.tiktok.com/@cascadehauling541" target="_blank" rel="noopener"><span class="icon">♪</span><span>TikTok<br>@cascadehauling541</span></a>
+    <a href="https://cash.app/$CascadeHauling541" target="_blank" rel="noopener"><span class="icon">💵</span><span>Cash App<br>$CascadeHauling541</span></a>
+  </div>
 
-  <a class="btn btn-plain" href="./">
-    <span class="icon">🌐</span>
-    <span class="words">
-      <span class="main">Full website</span>
-      <span class="sub">Services, photos of my work, and more</span>
-    </span>
-  </a>
-
-  <a class="btn" style="background:#00c853;color:#fff;" href="https://cash.app/$CascadeHauling541" target="_blank" rel="noopener"><span class="icon">💵</span><span class="words"><span class="main">Pay with Cash App $CascadeHauling541</span><span class="sub" style="color:#eafff0;">Cash or Cash App only, pay when job done</span></span></a> <a class="btn btn-fb" style="background:#1877f2;color:#fff;" href="https://www.facebook.com/profile.php?id=61594362854544" target="_blank" rel="noopener"><span class="icon">f</span><span class="words"><span class="main">Cascade Hauling Facebook</span><span class="sub" style="color:#e8f1fe;">Follow us for photos and updates</span></span></a> <a class="btn" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;" href="https://www.instagram.com/cascadehauling541/" target="_blank" rel="noopener"><span class="icon">◎</span><span class="words"><span class="main">Instagram @cascadehauling541</span><span class="sub" style="color:#ffeef5;">See our work photos</span></span></a> <a class="btn" style="background:#000;color:#fff;border:1px solid #333;" href="https://www.tiktok.com/@cascadehauling541" target="_blank" rel="noopener"><span class="icon">♪</span><span class="words"><span class="main">TikTok @cascadehauling541</span><span class="sub" style="color:#ddd;">Watch our job videos</span></span></a> <div class="card"><h2>What I haul</h2>
+  <div class="card"><h2>What I haul</h2>
     <p>Garage, attic, spare bedroom, home &amp; property clear outs. Furniture, appliances, mattresses, tires, yard debris, scrap metal, hot tubs — and material delivery: firewood, rock, mulch, hauled from you or to you.</p><p><strong>Landscaping:</strong> planting, laying mulch/gravel, brush/blackberry removal, mowing and weedeating. Quoted from photos with a $100 minimum — no hourly rate. Send photos for a quote.</p>
   </div>
 
@@ -168,7 +172,7 @@
       <li><span>Fridge / freezer</span><span class="price">$90+</span></li>
       <li><span>Tires</span><span class="price">$30 each</span></li><li><span>Landscaping — planting, mulch/gravel, brush/blackberry, mowing, weedeating (quote from photos)</span><span class="price">$100 minimum</span></li>
     </ul>
-    <p class="note">$100 minimum. Final price confirmed from your photos — upfront, no hidden fees. I do all the lifting. Cash or Cash App, pay when the job's done.</p>
+    <p class="note">Listed prices are starting prices. Every job has a $100 minimum job charge. Upfront pricing: final price is confirmed from your photos before work begins — no hidden fees. I do all the lifting. Cash or Cash App, pay when the job's done.</p>
   </div>
 
   <footer>
