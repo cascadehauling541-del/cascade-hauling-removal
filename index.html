@@ -4802,7 +4802,7 @@
                                     <option>Albany</option>
                                     <option>Lebanon</option>
                                     <option>Brownsville</option>
-                                    <option>Corvallis</option>
+                                    <option>Corvallis</option><option>Eugene</option>
                                     <option>Other</option>
                                 </select>
                             </div>
@@ -4921,7 +4921,7 @@
                                 <option>Albany</option>
                                 <option>Lebanon</option>
                                 <option>Brownsville</option>
-                                <option>Corvallis</option>
+                                <option>Corvallis</option><option>Eugene</option>
                                 <option>Another town</option>
                             </select>
                             <label for="bk-service">What do you need?</label>
@@ -5265,7 +5265,7 @@
                         lines.push(mode === 'heavy' ? 'Heavy materials (concrete, dirt, gravel, rock, roofing shingles, construction debris, heavy demolition waste) — custom quote' : 'Other service — custom quote from photos');
                     }
                     var town = document.getElementById('calcTown').value;
-                    var total = subtotal > 0 ? Math.max(100, subtotal) : 100;
+                    var travelFee = ({"Sweet Home": 0, "Lebanon": 20, "Brownsville": 25, "Albany": 50, "Corvallis": 70, "Eugene": 75})[town] || 0; var total = (subtotal > 0 ? Math.max(100, subtotal) : 100) + travelFee;
                     document.getElementById('calcTotal').textContent = custom ? 'Custom quote' : '$' + total + '+';
                     var mt = document.getElementById('calcMinimumTotal');
                     if (mt)
@@ -5278,13 +5278,13 @@
                     if (!custom && subtotal > 0) {
                         summary += '' + String.fromCharCode(10) + (mode === 'items' || mode === 'landscaping' ? 'Items subtotal: $' + subtotal + '+' : 'Starting price: $' + subtotal + (mode === 'volume' && lines[0].indexOf('Yard debris') !== 0 ? '' : '+'));
                         if (subtotal < 100)
-                            summary += '' + String.fromCharCode(10) + '$100 minimum applies once \u2014 total estimate: $100+ (not $' + subtotal + '+).';
+                            summary += '' + String.fromCharCode(10) + '$100 minimum applies once \u2014 total estimate: $' + total + '+ (not $' + subtotal + '+).';
                         else
                             summary += '' + String.fromCharCode(10) + 'Total estimate: $' + total + '+';
                     }
                     if (custom)
                         summary += '' + String.fromCharCode(10) + 'Final price confirmed from photos before work begins.';
-                    summary += '' + String.fromCharCode(10) + 'Pickup town: ' + town + (town !== 'Other' ? ' \u2014 same starting price' : '');
+                    summary += '' + String.fromCharCode(10) + 'Pickup town: ' + town + (town !== 'Other' ? (travelFee > 0 ? ' \u2014 includes $' + travelFee + ' travel fee in the total.' : ' \u2014 no travel fee.') : ' \u2014 travel may add a fee.');
                     if (town === 'Other') {
                         summary += '' + String.fromCharCode(10) + 'Travel may add \u2014 send photos for exact price.';
                     }
@@ -5795,7 +5795,7 @@
                 business: "Cascade Hauling & Removal",
                 phone: "(541) 232-2066",
                 phoneHref: "tel:+15412322066",
-                towns: ["Sweet Home", "Lebanon", "Albany", "Brownsville", "Corvallis"],
+                towns: ["Sweet Home", "Lebanon", "Albany", "Brownsville", "Corvallis", "Eugene"], travelFees: {"Sweet Home": 0, "Lebanon": 20, "Brownsville": 25, "Albany": 50, "Corvallis": 70, "Eugene": 75},
                 hours: "Open 7 days, 8 AM-9 PM",
                 pricing: {
                     minimum: 100,
