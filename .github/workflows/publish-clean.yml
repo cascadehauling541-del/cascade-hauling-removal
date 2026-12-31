@@ -1,0 +1,18 @@
+name: Publish clean website
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy clean site to index and hub
+        run: |
+          cp cascade-hauling-clean-website.html index.html
+          cp cascade-hauling-clean-website.html hub.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html hub.html
+          git diff --cached --quiet || git commit -m "Replace index and hub with clean hub-first website"
+          git push
