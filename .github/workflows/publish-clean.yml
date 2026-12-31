@@ -11,6 +11,23 @@ jobs:
         run: |
           cp cascade-hauling-clean-website.html index.html
           cp cascade-hauling-clean-website.html hub.html
+          python3 - <<'PY'
+          import pathlib, re
+          tags = "\n".join([
+              '<meta property="og:title" content="Cascade Hauling & Removal">',
+              '<meta property="og:description" content="Junk removal, cleanouts, moving, delivery, landscaping and demolition in Sweet Home, Albany, Lebanon, Brownsville, Corvallis and Eugene. Call or text (541) 232-2066">',
+              '<meta property="og:image" content="https://cascadehauling541-del.github.io/cascade-hauling-removal/cascade-logo-new-profile.jpg">',
+              '<meta property="og:url" content="https://cascadehauling541-del.github.io/cascade-hauling-removal/hub.html">',
+              '<meta name="twitter:card" content="summary_large_image">',
+              '<meta name="twitter:image" content="https://cascadehauling541-del.github.io/cascade-hauling-removal/cascade-logo-new-profile.jpg">',
+          ])
+          for name in ("index.html", "hub.html"):
+              p = pathlib.Path(name)
+              s = p.read_text(encoding="utf-8")
+              s = re.sub(r'\s*<meta[^>]+(?:property="og:[^"]*"|name="twitter:[^"]*")[^>]*>', "", s, flags=re.I)
+              s = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + "\n" + tags + "\n", s, count=1, flags=re.I)
+              p.write_text(s, encoding="utf-8")
+          PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html hub.html
