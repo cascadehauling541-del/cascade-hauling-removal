@@ -52,7 +52,7 @@ button,select,summary{min-height:44px}
 .nav-shell{position:sticky;top:12px;z-index:60;padding:12px 0 0}
 .nav{display:flex;align-items:center;gap:22px;background:rgba(5,14,24,.92);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:14px;padding:10px 14px 10px 18px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none;min-height:48px}
-.brand img{height:56px;width:auto;border-radius:8px}
+.brand img{height:56px;width:auto;aspect-ratio:1037/312;object-fit:contain;border-radius:8px}
 .nav-links{display:flex;gap:26px;margin-inline:auto}
 .nav-links a{text-decoration:none;font-weight:600;font-size:15px;color:#d8e7f1;padding:12px 2px}
 .nav-links a:hover{color:var(--cyan2)}
@@ -280,7 +280,7 @@ details p{color:var(--muted);margin:0;padding:0 60px 24px 44px;font-size:16px}
 .cta-actions .btn{min-width:min(340px,100%)}
 footer{border-top:1px solid var(--line);padding:58px 0 34px;background:#03070d}
 .foot-grid{display:grid;grid-template-columns:1.3fr .7fr 1fr;gap:44px}
-.foot-logo{width:min(440px,100%);border-radius:12px;border:1px solid var(--line)}
+.foot-logo{width:min(440px,100%);height:auto;aspect-ratio:1037/312;object-fit:contain;border-radius:12px;border:1px solid var(--line)}
 footer h3{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:20px;letter-spacing:.06em;margin:0 0 16px}
 .foot-links{list-style:none;padding:0;margin:0;display:grid;gap:4px}
 .foot-links a,.foot-links span{color:var(--muted);text-decoration:none;display:inline-flex;padding:8px 0;min-height:40px;align-items:center}
@@ -348,7 +348,8 @@ footer h3{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:20px;
   .shot img{height:190px}
   .areas-panel,.cta-panel{padding:34px 22px}
   .areas-panel::after{display:none}
-  #areaMap{height:320px}
+  #areaMap{height:360px}
+  .foot-logo{width:min(320px,100%);max-height:96px}
   html{scroll-padding-top:96px;scroll-padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .free-pickup{padding:42px 0 76px;scroll-margin-top:92px;scroll-margin-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .free-pickup .wrap{display:flex;flex-direction:column;align-items:center}
@@ -370,7 +371,7 @@ body.hub-open>header,body.hub-open>main,body.hub-open>footer,body.hub-open>.mobi
 .hub{display:none}
 body.hub-open .hub{display:block;min-height:100svh;background:radial-gradient(ellipse 90% 60% at 50% -10%,#083058 0%,#06101b 55%,#04090f 100%);padding:34px 0 calc(34px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 .hub-inner{width:min(880px,100% - 32px);margin-inline:auto;text-align:center}
-.hub-logo{width:min(460px,88%);height:auto;margin:0 auto;border-radius:14px;border:1px solid var(--line)}
+.hub-logo{width:min(460px,88%);height:auto;aspect-ratio:1037/312;object-fit:contain;margin:0 auto;border-radius:14px;border:1px solid var(--line)}
 .hub h1{font-size:clamp(44px,7vw,72px);margin:26px 0 10px}
 .hub-sub{color:#c9dae6;font-size:17px;margin:0 auto 8px;max-width:620px}
 .hub-towns{color:var(--muted);font-size:14.5px;font-weight:700;margin:0 0 28px}
@@ -799,6 +800,7 @@ body.hub-open .hub{display:block;min-height:100svh;background:radial-gradient(el
           </div>
           <div class="book-actions">
             <a class="btn btn-primary" id="sendText" href="#">Text booking ↗</a>
+            <a class="btn btn-ghost" id="sendEmail" href="mailto:cascadehauling541@gmail.com?subject=Cascade%20Hauling%20booking%20request&amp;body=Hi%20Cascade%2C%20I%27d%20like%20to%20book%20a%20job.">Email booking ✉</a>
             <a class="btn btn-ghost" href="#hub" data-show-hub>Cascade Hub ↑</a>
             <button class="btn btn-ghost" id="copyBooking" type="button">Copy booking</button>
             <a class="btn btn-ghost" href="tel:+15412322066">Call instead</a>
@@ -960,8 +962,8 @@ body.hub-open .hub{display:block;min-height:100svh;background:radial-gradient(el
         places: places,
         rows: $$(".town-chip"),
         baseStyle: "dark",
-        center: { lat:44.34, lng:-123.0 },
-        zoom: 9
+        center: { lat:44.343, lng:-122.997 },
+        zoom: 8.5
       }, showFallback);
     } catch (e) { showFallback(); }
   }
@@ -1218,6 +1220,9 @@ body.hub-open .hub{display:block;min-height:100svh;background:radial-gradient(el
   function refreshBooking(){
     var text = bookingText();
     $("#sendText").href = "sms:" + PHONE + "?&body=" + encodeURIComponent(text);
+    $("#sendEmail").href = "mailto:cascadehauling541@gmail.com?subject=" +
+      encodeURIComponent("Cascade Hauling booking — " + $("#bkTown").value + " · " + $("#bkService").value) +
+      "&body=" + encodeURIComponent(text);
   }
   $$("#bookForm input, #bookForm select, #bookForm textarea").forEach(function(el){
     el.addEventListener("input", refreshBooking);
